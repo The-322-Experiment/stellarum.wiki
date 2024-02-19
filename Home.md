@@ -1,0 +1,1 @@
+did you know? gods are overpowered and need to be majorly nerfed. 
